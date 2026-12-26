@@ -4,3 +4,6 @@ Plataforma web que apoia a operação do Terminal Turístico Náutico da Bahia (
 
 ## Protótipo no Figma 
 [Ver protótipo no Figma](https://www.figma.com/design/NWfMkPqBuyRqLPRmYBm6YN/Mar%C3%A9-Em-Movimento?node-id=1669-162202&t=0ePt56Ph0wEYmSOJ-1)
+
+## Telas do projeto
+![Tela inicial](design/tela-inicial.png)
